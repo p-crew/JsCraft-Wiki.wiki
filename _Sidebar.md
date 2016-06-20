@@ -3,3 +3,4 @@
  * [1 - Hello World](https://github.com/pcr3w/JsCraft-Wiki/wiki/Hello-World)
 * [Documentation](https://github.com/pcr3w/JsCraft-Wiki/wiki/Documentation)
  * [Chat](https://github.com/pcr3w/JsCraft-Wiki/wiki/Docs---Chat)
+ * [Event](https://github.com/pcr3w/JsCraft-Wiki/wiki/Docs---Event)
