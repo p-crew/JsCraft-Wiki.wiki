@@ -1,6 +1,7 @@
 * [Home](https://github.com/pcr3w/JsCraft-Wiki/wiki)
 * [Tutorials](https://github.com/pcr3w/JsCraft-Wiki/wiki/Tutorials)
  * [1 - Hello World](https://github.com/pcr3w/JsCraft-Wiki/wiki/Hello-World)
+ * [2 - Events and Time](https://github.com/pcr3w/JsCraft-Wiki/wiki/Event-Minigame)
 * [Documentation](https://github.com/pcr3w/JsCraft-Wiki/wiki/Documentation)
  * [Chat](https://github.com/pcr3w/JsCraft-Wiki/wiki/Docs---Chat)
  * [Event](https://github.com/pcr3w/JsCraft-Wiki/wiki/Docs---Event)
