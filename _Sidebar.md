@@ -4,3 +4,4 @@
 * [Documentation](https://github.com/pcr3w/JsCraft-Wiki/wiki/Documentation)
  * [Chat](https://github.com/pcr3w/JsCraft-Wiki/wiki/Docs---Chat)
  * [Event](https://github.com/pcr3w/JsCraft-Wiki/wiki/Docs---Event)
+ * [Time](https://github.com/pcr3w/JsCraft-Wiki/wiki/Docs---Time)
