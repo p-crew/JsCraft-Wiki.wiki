@@ -1,4 +1,3 @@
-# Hello World
 Today, we'll be writing your very first mod for Minecraft and will go over the basics that you need to know.
 
 First of all, you'll be needing a working JsCraft environment - click [here](https://github.com/pcr3w/JsCraft-Wiki/wiki) if you haven't set that up already. Once you've successfully installed JsCraft, create a new folder in _js/mods_ called _Tutorial_ or any other name you want.
