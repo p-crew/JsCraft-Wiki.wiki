@@ -61,6 +61,6 @@ Time.thread(function() {
 // this will be shown before the 'In thread' message
 Chat.sendToAll(new ChatMessage("Outside thread"));
 ```
+Now that you know a bit more about the `Time` class and handling events, we can make a small game out of it. We'll be making a minigame in which the user has to kill as many entities as possible in 1 minute. This may seem fairly simple, but later on in this series, we'll be expanding on it.
 
-#TO BE FINISHED
-_We'll be starting off by planning what to do. I'm going to be using the `ON_ENTITY_DEATH` and `ON_PLAYER_JOIN` events to create a game in which the player has to kill as many entities as possible in one minute._
+#Continue
