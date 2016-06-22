@@ -62,5 +62,55 @@ Time.thread(function() {
 Chat.sendToAll(new ChatMessage("Outside thread"));
 ```
 Now that you know a bit more about the `Time` class and handling events, we can make a small game out of it. We'll be making a minigame in which the user has to kill as many entities as possible in 1 minute. This may seem fairly simple, but later on in this series, we'll be expanding on it.
+First of all, we need to setup several variables to keep track of the current game state (running and not running) and the number of kills. This will go in the `init` section of the mod.
+``` javascript
+var gameRunning = false;
+var numberOfKills = 0;
+```
+We then need to make the game start when the player joins. To do this, we'll add an event listener and create a countdown.
+``` javascript
+// register the event listener
+EventBus.register(Events.ON_PLAYER_JOIN, function(event) {
+    Chat.sendToAll(new ChatMessage("Game starts in 5!"));
+    // wait 1 second
+    Time.wait(1000);
+    Chat.sendToAll(new ChatMessage("Game starts in 4!"));
+    Time.wait(1000);
+    Chat.sendToAll(new ChatMessage("Game starts in 3!"));
+    Time.wait(1000);
+    Chat.sendToAll(new ChatMessage("Game starts in 2!"));
+    Time.wait(1000);
+    Chat.sendToAll(new ChatMessage("Game starts in 1!"));
+    Time.wait(1000);
+    Chat.sendToAll(new ChatMessage("Go!!!"));
+    
+    // keep track of the game being run
+    gameRunning = true;
+});
+```
+We'll then want to add another event listener to keep track of the entity deaths. We only want this to be updated if the game is running though.
+``` javascript
+EventBus.register(Events.ON_ENTITY_DEATH, function(event) {
+    // if the game is running
+    if(gameRunning) {
+        // increment the kill count
+        numberOfKills++;
+    }
+});
+```
+This will work, but it won't end because we haven't set `gameRunning` to `false` anywhere. To do this, we'll need to go back to the `ON_PLAYER_JOIN` listener and add the following:
+``` javascript
+// create a new thread to wait for 60 seconds and then end the game
+Time.thread(function() {
+    // wait 60 seconds
+    Time.wait(60000);
+    // set the game to finished
+    gameRunning = false;
+    
+    // display the number of kills
+    Chat.sendToAll(new ChatMessage("Game over! You killed " + numberOfKills + " entities!"));
+});
+```
+This adds a new thread which waits for 60 seconds before ending the game and telling the player how many entities they killed.
 
 #Continue
