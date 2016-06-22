@@ -34,6 +34,8 @@ var tutorialMod = new Mod({
 // all mods have to be registered like this if you want them to be loaded
 ModRegistry.registerMod(tutorialMod);
 ```
+Get rid of the event handler code, as we'll be rewriting it today.
+
 Before we start the planning, we need to go over events in a little bit more detail. Events are created for nearly everything that happens in Minecraft; players joining, entities being created, blocks being destroyed, etc. JsCraft allows you to intercept these events and manipulate, adding your own code to the event or even cancelling it altogether. You do this by registering an event handler to handle a specific event. Generally, you do it like this:
 ``` javascript
 EventBus.register(Events.EVENT_ID_HERE, function() {
@@ -112,5 +114,62 @@ Time.thread(function() {
 });
 ```
 This adds a new thread which waits for 60 seconds before ending the game and telling the player how many entities they killed.
+That's it! You've now made a minigame using JsCraft! If you've had any problems, look at the code below - yours should look similar.
+``` javascript
+// to create a mod, you create a new Mod object and register it
+var tutorialMod = new Mod({
+    // I'll call this mod 'Our first mod' but you can name it anything 
+    name : "Our first mod",
+    // the version is only to help the user tell what version of the mod they're using - it doesn't affect anything else
+    version : "1.0",
+    // put your name (or names if multiple people are working on the mod) here
+    author : "pcr3w",
+    
+    // the init function gets called to setup your mod - treat it as if it is the global scope
+    init : function() {
+		var gameRunning = false;
+		var numberOfKills = 0;
+		
+		// register the event listener
+		EventBus.register(Events.ON_PLAYER_JOIN, function(event) {
+			Chat.sendToAll(new ChatMessage("Game starts in 5!"));
+			// wait 1 second
+			Time.wait(1000);
+			Chat.sendToAll(new ChatMessage("Game starts in 4!"));
+			Time.wait(1000);
+			Chat.sendToAll(new ChatMessage("Game starts in 3!"));
+			Time.wait(1000);
+			Chat.sendToAll(new ChatMessage("Game starts in 2!"));
+			Time.wait(1000);
+			Chat.sendToAll(new ChatMessage("Game starts in 1!"));
+			Time.wait(1000);
+			Chat.sendToAll(new ChatMessage("Go!!!"));
+			
+			// keep track of the game being run
+			gameRunning = true;
+			
+			Time.thread(function() {
+				// wait 60 seconds
+				Time.wait(60000);
+				// set the game to finished
+				gameRunning = false;
+				
+				// display the number of kills
+				Chat.sendToAll(new ChatMessage("Game over! You killed " + numberOfKills + " entities!"));
+			});
+		});
+		
+		EventBus.register(Events.ON_ENTITY_DEATH, function(event) {
+			// if the game is running
+			if(gameRunning) {
+				// increment the kill count
+				numberOfKills++;
+			}
+		});
+    }
+});
 
-#Continue
+// all mods have to be registered like this if you want them to be loaded
+ModRegistry.registerMod(tutorialMod);
+```
+For a challenge, try to rewrite the mod and simplify parts of the code - i.e the countdown could be in a `for` loop. Next time, we'll be covering how to manipulate the world by placing blocks.
