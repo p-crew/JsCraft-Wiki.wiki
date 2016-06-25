@@ -150,3 +150,102 @@ material.isSolid();
 // returns true if the material doesn't require a tool to be mined, false otherwise
 material.isToolNotRequired();
 ```
+
+### Block
+The `Block` class represent block types in Minecraft and can be used to create your own block.
+``` javascript
+// you can create your new blocks like this, passing in a JavaScript object (all of the fields are optional)
+new Block({
+    // the Material that this block has
+    material : blockMaterial,
+    
+    // a function to be called when the block is added to the world (takes the world and position it is placed in)
+    onAdded : function(world, position) {},
+    
+    // a function to be called when the block is clicked by a player (takes the world, block position and the player that clicked it)
+    onClick : function(world, position, player) {},
+    
+    // a function to be called when an entity collides with the block (takes the world, block position and the entity that collided with it)
+    onCollide : function(world, position, entity) {},
+    
+    // a function to be called when the block is right clicked (takes the world, block position and the player that right clicked it)
+    onActivated : function(world, position, player) {
+        // return true to cancel further processing, false otherwise
+        return false;
+    },
+    
+    // a function to be called when the block is placed (takes the world, block position, the living entity that placed it and the itemstack that it was a part of)
+    onPlaced : function(world, position, livingEntity, itemstack) {},
+    
+    // a function to say whether the block is an opaque cube
+    isOpaqueCube : function() {
+        // return false to have transparent textures and change the block size, false otherwise
+        return true;
+    }
+});
+
+// sets the name of the block in the registry manually - returns the block to allow chaining
+block.setRegistryName(name);
+
+// sets the resistance of the block - returns the block to allow chaining
+block.setResistance(resistance);
+
+// manually sets the unlocalised name of the block - returns the block to allow chaining
+block.setUnlocalisedName(name);
+
+// sets how much light the block gives off - returns the block to allow chaining
+block.setLightLevel(level);
+
+// sets how much light the block lets through - returns the block to allow chaining
+block.setLightOpacity(opacity);
+
+// makes the block unbreakable (in survival) - returns the block to allow chaining
+block.setUnbreakable();
+
+// sets the creative tab of the block - returns the block to allow chaining
+block.setCreativeTab(tab);
+
+// sets the hardness of the block - returns the block to allow chaining
+block.setHardness(hardness);
+
+// sets the slipperiness of the block - returns the block to allow chaining
+block.setSlipperiness(slipperiness);
+
+// sets whether the block can be replaced during world-gen - returns the block to allow chaining
+block.setReplaceable(replaceable);
+
+// returns true if the block is translucent, false otherwise
+block.isTranslucent();
+
+// returns true if the block looks opaque, false otherwise
+block.isVisuallyOpaque();
+
+// returns true if the block can be collided with, false otherwise
+block.isCollidable();
+
+// returns true if the block is a full block, false otherwise
+block.isFullBlock();
+
+// returns true if the block is a full cube, false otherwise
+block.isFullCube();
+
+// returns true if the block is a flowerpot, false otherwise
+block.isFlowerPot();
+
+// returns true if the block is a normal cube, false otherwise
+block.isNormalCube();
+
+// returns the material of the block
+block.getMaterial();
+
+// returns a number representing how slippery the block is
+block.getSlipperiness();
+
+// returns true if the block provides power, false otherwise
+block.providesPower();
+
+// returns true if the block ticks randomly, false otherwise
+block.ticksRandomly();
+```
+
+# Continue docs - up to `setXpDrop`
