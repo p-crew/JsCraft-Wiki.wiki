@@ -29,7 +29,7 @@ position.down(n);
 // moves the BlockPos up 1 block
 position.up();
 
-// moves up BlockPos up'n' number of blocks
+// moves up BlockPos up 'n' number of blocks
 position.up(n);
 
 // moves the BlockPos north 1 block
@@ -45,10 +45,10 @@ position.south();
 position.south(n);
 
 // moves the BlockPos east 1 block
-position.east ();
+position.east();
 
 // moves the BlockPos east 'n' number of blocks
-position.east (n);
+position.east(n);
 
 // moves the BlockPos west 1 block
 position.west();
@@ -214,6 +214,15 @@ block.setSlipperiness(slipperiness);
 // sets whether the block can be replaced during world-gen - returns the block to allow chaining
 block.setReplaceable(replaceable);
 
+// sets the largest number of items this block will drop
+block.setMaxDrop(amount);
+
+// sets the smallest number of items this block will drop
+block.setMinDrop(amount);
+
+// sets the item that this block will drop
+block.setDrop(item);
+
 // returns true if the block is translucent, false otherwise
 block.isTranslucent();
 
@@ -246,6 +255,31 @@ block.providesPower();
 
 // returns true if the block ticks randomly, false otherwise
 block.ticksRandomly();
-```
 
-# Continue docs - up to `setXpDrop`
+// drops the given amount of xp at the block position given in the world
+block.setXpDrop(world, position, xp);
+
+// gets the colour of the block as a single number (only works with some blocks)
+block.getColour();
+
+// returns the creative tab that this block is in
+block.getCreativeTab();
+
+// returns this block as an item
+block.getItem();
+
+// returns a value representing how much light the block lets through
+block.getLightOpacity();
+
+// returns a value representing how much light the block gives off
+block.getLightValue();
+
+// returns the block's localised name
+block.getLocalisedName();
+
+// returns the block's unlocalised name
+block.getUnlocalisedName();
+
+// returns the block's name in the registry
+block.getRegistryName();
+```
