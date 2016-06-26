@@ -5,6 +5,7 @@
 * [Tutorials](https://github.com/pcr3w/JsCraft-Wiki/wiki/Tutorials)
  * [1 - Hello World](https://github.com/pcr3w/JsCraft-Wiki/wiki/Hello-World)
  * [2 - Events and Time](https://github.com/pcr3w/JsCraft-Wiki/wiki/Event-Minigame)
+ * [3 - Placing blocks](https://github.com/pcr3w/JsCraft-Wiki/wiki/Bunker-Builder)
 * [Documentation](https://github.com/pcr3w/JsCraft-Wiki/wiki/Documentation)
  * [Chat](https://github.com/pcr3w/JsCraft-Wiki/wiki/Docs---Chat)
  * [Event](https://github.com/pcr3w/JsCraft-Wiki/wiki/Docs---Event)
