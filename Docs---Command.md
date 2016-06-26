@@ -1,4 +1,4 @@
-Command related functions are split up into 3 classes - `Command`, `CommandRegistry`, `CommandSender`.
+Command related functions are split up into 3 classes - `Command`, `CommandRegistry`, and `CommandSender`.
 
 ***
 
@@ -28,4 +28,31 @@ The `CommandRegistry` class is used to register commands with JsCraft. It only c
 ``` javascript
 // registers the given command with JsCraft
 CommandRegistry.registerCommand(command);
+```
+
+***
+
+### Command
+The `Command` class is used to create and represent a Minecraft command.
+``` javascript
+// you can create commands like this - passing in a JavaScript object (no fields are optional)
+new Command({
+    // the name of the command (used like '/<commandName>')
+    name : commandName,
+    
+    // a function to return the usage of the function (can be based on the sender)
+    getUsage: function(sender) {
+        // MUST return a string detailing how to use the command
+        return "/<commandName>";
+    },
+    
+    // a function to process the command (takes the command sender and an array of the arguments given)
+    process : function(sender, args) {}
+});
+
+// returns the name of the command
+command.getName();
+
+// returns the usage of the command for the given player
+command.getUsage(player);
 ```
