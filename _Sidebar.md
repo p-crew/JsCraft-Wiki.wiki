@@ -8,3 +8,4 @@
  * [Time](https://github.com/pcr3w/JsCraft-Wiki/wiki/Docs---Time)
  * [Block](https://github.com/pcr3w/JsCraft-Wiki/wiki/Docs---Block)
  * [Command](https://github.com/pcr3w/JsCraft-Wiki/wiki/Docs---Command)
+ * [World](https://github.com/pcr3w/JsCraft-Wiki/wiki/Docs---World)
