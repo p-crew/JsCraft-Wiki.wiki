@@ -1,5 +1,6 @@
 * [Home](https://github.com/pcr3w/JsCraft-Wiki/wiki)
 * [Examples](https://github.com/pcr3w/JsCraft-Wiki/wiki/Examples)
+ * [Basic Template](https://github.com/pcr3w/JsCraft-Wiki/wiki/Mod-Template)
  * [Useful Crafting](https://github.com/pcr3w/JsCraft-Wiki/wiki/Useful-Crafting)
 * [Tutorials](https://github.com/pcr3w/JsCraft-Wiki/wiki/Tutorials)
  * [1 - Hello World](https://github.com/pcr3w/JsCraft-Wiki/wiki/Hello-World)
