@@ -151,6 +151,28 @@ material.isSolid();
 material.isToolNotRequired();
 ```
 
+***
+
+### BlockSound
+The `BlockSound` class represents the sound of a Minecraft block and can be used to set the sound of custom blocks.
+``` javascript
+// these are all of the valid block sounds
+BlockSound.ANVIL;
+BlockSound.CLOTH;
+BlockSound.GLASS;
+BlockSound.GRASS;
+BlockSound.GRAVEL;
+BlockSound.LADDER;
+BlockSound.METAL;
+BlockSound.PISTON;
+BlockSound.SAND;
+BlockSound.SNOW;
+BlockSound.STONE;
+BlockSound.WOOD;
+```
+
+***
+
 ### Block
 The `Block` class represent block types in Minecraft and can be used to create your own block.
 ``` javascript
@@ -214,14 +236,17 @@ block.setSlipperiness(slipperiness);
 // sets whether the block can be replaced during world-gen - returns the block to allow chaining
 block.setReplaceable(replaceable);
 
-// sets the largest number of items this block will drop
+// sets the largest number of items this block will drop - returns the block to allow chaining
 block.setMaxDrop(amount);
 
-// sets the smallest number of items this block will drop
+// sets the smallest number of items this block will drop - returns the block to allow chaining
 block.setMinDrop(amount);
 
-// sets the item that this block will drop
+// sets the item that this block will drop - returns the block to allow chaining
 block.setDrop(item);
+
+// sets the sound of the block to the given BlockSound - returns the block to allow chaining
+block.setSound(blockSound);
 
 // returns true if the block is translucent, false otherwise
 block.isTranslucent();
