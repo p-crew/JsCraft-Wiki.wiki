@@ -203,6 +203,18 @@ new Block({
     isOpaqueCube : function() {
         // return false to have transparent textures and change the block size, false otherwise
         return true;
+    },
+    
+    // a function to get the indirect power that this block is providing
+    getWeakPower : function(blockPos) {
+        // return the weak power of the block (0 to 15)
+        return 15;
+    }
+
+    // a function to get the direct power that this block is providing
+    getStrongPower : function(blockPos) {
+        // return the strong power of the block (0 to 15)
+        return 15;
     }
 });
 
