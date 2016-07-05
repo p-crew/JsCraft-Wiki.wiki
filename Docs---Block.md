@@ -215,7 +215,10 @@ new Block({
     getStrongPower : function(blockPos) {
         // return the strong power of the block (0 to 15)
         return 15;
-    }
+    },
+    
+    // called when the block ticks or is updated
+    onUpdate : function(world, blockPos) {}
 });
 
 // sets the name of the block in the registry manually - returns the block to allow chaining
