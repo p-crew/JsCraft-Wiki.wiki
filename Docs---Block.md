@@ -370,7 +370,7 @@ new TileEntity({
     init : function(world, blockPos, nbt) {},
     
     // this function is called every tick to update the tile entity
-    update : function(world, blockPos, nbt) {}
+    update : function(age, world, blockPos, nbt) {}
 });
 ```
 
