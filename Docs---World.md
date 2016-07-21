@@ -50,6 +50,19 @@ provider.getTime();
 ### World
 The `World` class contains the majority of the world-related functions.
 ``` javascript
+
+// removes the tile entity at the given position
+world.removeTileEntity(x, y, z);
+
+// removes the tile entity at the given position
+world.removeTileEntity(blockPos);
+
+// returns the tile entity at the given position
+world.getTileEntity(x, y, z);
+
+// returns the tile entity at the given position
+world.getTileEntity(blockPos);
+
 // returns true if the block at the given BlockPos is being powered, false if not
 world.isBlockPowered(pos);
 
