@@ -79,6 +79,9 @@ The `BLockRegistry` class can be used to register your own blocks with JsCraft. 
 ``` javascript
 // this registers the given block with the id provided - note that textures used must have the same name
 BlockRegistry.registerBlock(block, blockID);
+
+// this registers the given crop with the id provided - crops need several textures to represent the various stages of growth
+BlockRegistry.registerCrop(crop, cropID);
 ```
 
 ***
@@ -181,6 +184,12 @@ new Block({
     // the Material that this block has
     material : blockMaterial,
     
+    // whether this block can be collided with - false if the players should fall through it
+    solid : true,
+
+    // the id of the tile entity that this block has - use for more complex blocks as tile entities can store NBT
+    tileEntity : "tileEntityID",
+    
     // a function to be called when the block is added to the world (takes the world and position it is placed in)
     onAdded : function(world, position) {},
     
@@ -218,7 +227,10 @@ new Block({
     },
     
     // called when the block ticks or is updated
-    onUpdate : function(world, blockPos) {}
+    onUpdate : function(world, blockPos) {},
+    
+    // called whenever a neighbour block updates
+    onNeighborBlockChange : function(world, blockPos, neighbourBlock) {}
 });
 
 // sets the name of the block in the registry manually - returns the block to allow chaining
@@ -322,4 +334,51 @@ block.getUnlocalisedName();
 
 // returns the block's name in the registry
 block.getRegistryName();
+```
+
+***
+
+### Crop
+The `Crop` object has all of the functions and parameters of `Block` but also has it's own.
+``` javascript
+// creates a new crop with the given parameters - all are optional and many are inherited from Block
+new Crop({
+    // all of the Block parameters here
+
+    // the item that is a seed for this crop - placing the crop when the item is used is up to the user to implement
+    seed : seedItem,
+
+    // the item that is this crop - used for drops (for example, the wheat item in Minecraft)
+    crop : cropItem,
+    
+    // called to check whether the crop can be placed on a block
+    canPlaceOn : function(block) {
+        // return true if the crop can be placed on the given block
+        return true;
+    }
+});
+```
+
+***
+
+### TileEntity
+Tile entities are hidden entities attached to blocks that update every tick and can store custom NBT data. They're used to add more complex features to blocks.
+``` javascript
+// creates a new tile entity with the given parameters - all are optional
+new TileEntity({
+    // this function is called to initiate the tile entity when it is first added
+    init : function(world, blockPos, nbt) {},
+    
+    // this function is called every tick to update the tile entity
+    update : function(world, blockPos, nbt) {}
+});
+```
+
+***
+
+### TileEntityRegistry
+The `TileEntityRegistry` is used to register tile entities with a specific ID.
+``` javascript
+// registers the given tile entity with the id provided
+TileEntityRegistry.registerTileEntity(tileEntity, tileEntityId);
 ```
