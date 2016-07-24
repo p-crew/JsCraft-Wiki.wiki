@@ -28,7 +28,7 @@ EventBus.register(Events.ON_PLAYER_JOIN, function(event) {
     var world = player.getWorld();
 
     // you could also do '!world.isRemote()'
-    if(world.isServer()) {
+    if(World.isServer()) {
         var creeperEntity = new CreeperEntity(world);
         creeperEntity.setPosition(player.getPosition().up(2));
 
