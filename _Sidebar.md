@@ -8,6 +8,7 @@
  * [3 - Placing blocks](https://github.com/pcr3w/JsCraft-Wiki/wiki/Bunker-Builder)
  * [4 - Spawning entities](https://github.com/pcr3w/JsCraft-Wiki/wiki/Spawning-Entities)
  * [5 - Custom creative tabs](https://github.com/pcr3w/JsCraft-Wiki/wiki/Adding-creative-tabs)
+ * [6 - Custom items](https://github.com/pcr3w/JsCraft-Wiki/wiki/Adding-items)
 * [Documentation](https://github.com/pcr3w/JsCraft-Wiki/wiki/Documentation)
  * [Chat](https://github.com/pcr3w/JsCraft-Wiki/wiki/Docs---Chat)
  * [Event](https://github.com/pcr3w/JsCraft-Wiki/wiki/Docs---Event)
