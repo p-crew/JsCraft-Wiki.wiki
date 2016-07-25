@@ -55,4 +55,4 @@ EventBus.register(Events.ON_PLAYER_JOIN, function(event) {
 ```
 If you save this and run Minecraft, when you join you should be greeted by (with your name, not `pcr3w`):
 ![](http://i.imgur.com/uyaZInk.png)
-That's it! You've made your first Minecraft mod! If you would like to learn more about [Events](https://github.com/pcr3w/JsCraft-Wiki/wiki/Docs---Event) or [Chat](https://github.com/pcr3w/JsCraft-Wiki/wiki/Docs---Chat), then follow the links. Next time, we'll be going over events in more detail and will make a minigame.
+That's it! You've made your first Minecraft mod! Next time, we'll be going over events in more detail and will make a minigame.
