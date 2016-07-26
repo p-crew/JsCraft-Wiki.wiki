@@ -1,1 +1,1 @@
-There are several examples of mods here - feel free to use the code and change it as much as you like.
+There are several examples of mods here - feel free to use the code and change it as much as you like. All of the examples can also be found [here](https://github.com/pcr3w/JsCraft-Examples/) with any assets they require - to run them, just download the mods and place them in the `js/mods` folder (with JsCraft installed).
