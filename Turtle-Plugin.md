@@ -3,7 +3,7 @@ This mod adds a 'turtle' plugin that is available to all other mods.
 ***
 
 ``` javascript
-var turtlePlugin = new Mod({
+ModRegistry.registerMod(new Mod({
 	name : "Turtle Plugin",
 	version : "0.1",
 	author : "pcr3w",
@@ -81,7 +81,5 @@ var turtlePlugin = new Mod({
 			}
 		});
 	}
-});
-
-ModRegistry.registerMod(turtlePlugin);
+}));
 ```
