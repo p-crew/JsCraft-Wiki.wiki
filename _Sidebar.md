@@ -10,4 +10,5 @@
  * [4 - Spawning entities](https://github.com/pcr3w/JsCraft-Wiki/wiki/Spawning-Entities)
  * [5 - Custom creative tabs](https://github.com/pcr3w/JsCraft-Wiki/wiki/Adding-creative-tabs)
  * [6 - Custom items](https://github.com/pcr3w/JsCraft-Wiki/wiki/Adding-items)
+ * [7 - Adding crafting recipes](https://github.com/pcr3w/JsCraft-Wiki/wiki/Adding-recipes)
 * [Documentation](https://github.com/pcr3w/JsCraft-Wiki/wiki/Documentation)
