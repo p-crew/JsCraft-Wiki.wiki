@@ -3,6 +3,7 @@
  * [Basic Template](https://github.com/pcr3w/JsCraft-Wiki/wiki/Mod-Template)
  * [Useful Crafting](https://github.com/pcr3w/JsCraft-Wiki/wiki/Useful-Crafting)
  * [Turtle Plugin](https://github.com/pcr3w/JsCraft-Wiki/wiki/Turtle-Plugin)
+ * [Redstone Striker](https://github.com/pcr3w/JsCraft-Wiki/wiki/Redstone-Striker)
 * [Tutorials](https://github.com/pcr3w/JsCraft-Wiki/wiki/Tutorials)
  * [1 - Hello world!](https://github.com/pcr3w/JsCraft-Wiki/wiki/Hello-World)
  * [2 - Events and Time](https://github.com/pcr3w/JsCraft-Wiki/wiki/Event-Minigame)
@@ -11,4 +12,5 @@
  * [5 - Custom creative tabs](https://github.com/pcr3w/JsCraft-Wiki/wiki/Adding-creative-tabs)
  * [6 - Custom items](https://github.com/pcr3w/JsCraft-Wiki/wiki/Adding-items)
  * [7 - Adding crafting recipes](https://github.com/pcr3w/JsCraft-Wiki/wiki/Adding-recipes)
+ * [8 - Custom armour and tools](https://github.com/pcr3w/JsCraft-Wiki/wiki/Creating-armour-and-tools)
 * [Documentation](https://github.com/pcr3w/JsCraft-Wiki/wiki/Documentation)
