@@ -67,3 +67,5 @@ LanguageRegistry.addItemEntry("en_US", "customSword", "Custom Sword");
 ```
 
 You should now know how to make your own tools and armour. Seeing as I only showed you a chestplate and sword, try to make the rest on your own. Next time, we'll be looking at the plugin system.
+
+![](http://i.imgur.com/wqcP3ra.png)
