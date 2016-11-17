@@ -13,3 +13,10 @@ var myRobot = new Robot();
 // methods and fields can be accessed from the new instance
 myRobot.mouseMove(100, 100);
 ```
+
+### Casting objects
+```javascript
+// objects can be casted (forced into being a compatible class type) by using Type.cast
+// this takes the object to be casted and the class that it is to be casted to
+var instance = Type.cast(superClassInstance, SubClass);
+```
