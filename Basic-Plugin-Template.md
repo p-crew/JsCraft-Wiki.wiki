@@ -26,6 +26,6 @@ var pluginMod = new Mod({
         // register plugins here
     }
 });
-```
 
 ModRegistry.registerMod(mod);
+```
