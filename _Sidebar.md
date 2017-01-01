@@ -17,3 +17,4 @@
  * [9 - The plugin system](https://github.com/pcr3w/JsCraft-Wiki/wiki/The-plugin-system)
 * [Documentation](https://github.com/pcr3w/JsCraft-Wiki/wiki/Documentation)
 * [Useful tips](https://github.com/pcr3w/JsCraft-Wiki/wiki/Useful-tips)
+* [Common issues](https://github.com/pcr3w/JsCraft-Wiki/wiki/Resolving-Issues)
