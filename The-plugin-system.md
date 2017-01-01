@@ -63,4 +63,4 @@ compatibilityChecker.registerName("This name is now registered!");
 var registered = compatibilityChecker.isRegistered("This name is now registered!");
 ```
 
-You now know how to load and store plugins! This should come in handy if you ever want to use a JsCraft mod API or if you want to provide an API of your own. Next time, I'll be going over how to add custom blocks to Minecraft.
+You now know how to load and store plugins! This should come in handy if you ever want to use a JsCraft mod API or if you want to provide an API of your own. Next time, I'll be teaching you how to add localisation to your mods.
