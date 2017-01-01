@@ -9,7 +9,8 @@ Here are all of the current tutorials for JsCraft, starting off basic and workin
 * [Creative tabs](https://github.com/pcr3w/JsCraft-Wiki/wiki/Adding-creative-tabs) - Learning how to add custom creative tabs
 * [Custom items](https://github.com/pcr3w/JsCraft-Wiki/wiki/Adding-items) - Creating a burning stick item
 * [Crafting recipes](https://github.com/pcr3w/JsCraft-Wiki/wiki/Adding-recipes) - Making crafting recipes for our items
-* [The plugin system](https://github.com/pcr3w/JsCraft-Wiki/wiki/The-plugin-system)
+* [The plugin system](https://github.com/pcr3w/JsCraft-Wiki/wiki/The-plugin-system) - Adding custom plugins for inter-mod communication
+* [Localisation](https://github.com/pcr3w/JsCraft-Wiki/wiki/Localisation) - Adding translations for items, blocks, etc in different languages
 * _More planned..._
 
 ## Intermediate
