@@ -15,6 +15,7 @@
  * [7 - Adding crafting recipes](https://github.com/pcr3w/JsCraft-Wiki/wiki/Adding-recipes)
  * [8 - Custom armour and tools](https://github.com/pcr3w/JsCraft-Wiki/wiki/Creating-armour-and-tools)
  * [9 - The plugin system](https://github.com/pcr3w/JsCraft-Wiki/wiki/The-plugin-system)
+ * [10 - Localisation](https://github.com/pcr3w/JsCraft-Wiki/wiki/Localisation)
 * [Documentation](https://github.com/pcr3w/JsCraft-Wiki/wiki/Documentation)
 * [Useful tips](https://github.com/pcr3w/JsCraft-Wiki/wiki/Useful-tips)
 * [Common issues](https://github.com/pcr3w/JsCraft-Wiki/wiki/Resolving-Issues)
