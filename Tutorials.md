@@ -21,5 +21,5 @@ Here are all of the current tutorials for JsCraft, starting off basic and workin
 ## Advanced
 * _None yet!_
 
-## Extended
+## Expert
 * _None yet!_
