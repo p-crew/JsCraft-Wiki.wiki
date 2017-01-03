@@ -25,3 +25,7 @@ var myBlock = new Block({
 
 When you run the game, your block should now have a custom model!
 ![](http://i.imgur.com/O5emXVN.png)
+
+You can now add custom models for your blocks. The same principle applies for items but the model folder is `models\item` instead and the `isOpaqueCube` function is no longer needed. 
+
+Next time, we'll be looking at tile entities - a way for you to add more complex block behaviours.
