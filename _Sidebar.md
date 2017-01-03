@@ -6,7 +6,7 @@
  * [Turtle plugin](https://github.com/pcr3w/JsCraft-Wiki/wiki/Turtle-Plugin)
  * [Redstone Striker](https://github.com/pcr3w/JsCraft-Wiki/wiki/Redstone-Striker)
 * [Tutorials](https://github.com/pcr3w/JsCraft-Wiki/wiki/Tutorials)
- * Beginner
+ * [Beginner](https://github.com/pcr3w/JsCraft-Wiki/wiki/Tutorials#beginner)
     * [Hello world!](https://github.com/pcr3w/JsCraft-Wiki/wiki/Hello-World)
     * [Events and Time](https://github.com/pcr3w/JsCraft-Wiki/wiki/Event-Minigame)
     * [Placing blocks](https://github.com/pcr3w/JsCraft-Wiki/wiki/Bunker-Builder)
@@ -18,11 +18,11 @@
     * [Localisation](https://github.com/pcr3w/JsCraft-Wiki/wiki/Localisation)
     * [Custom blocks](https://github.com/pcr3w/JsCraft-Wiki/wiki/Custom-Blocks)
     * [Custom block models](https://github.com/pcr3w/JsCraft-Wiki/wiki/Custom-block-models)
- * Intermediate
+ * [Intermediate](https://github.com/pcr3w/JsCraft-Wiki/wiki/Tutorials#intermediate)
     * [Custom armour and tools](https://github.com/pcr3w/JsCraft-Wiki/wiki/Creating-armour-and-tools)
- * Advanced
+ * [Advanced](https://github.com/pcr3w/JsCraft-Wiki/wiki/Tutorials#advanced)
     * _Planned_
- * Expert
+ * [Expert](https://github.com/pcr3w/JsCraft-Wiki/wiki/Tutorials#expert)
     * _Planned_
 * [Documentation](https://github.com/pcr3w/JsCraft-Wiki/wiki/Documentation)
 * [Useful tips](https://github.com/pcr3w/JsCraft-Wiki/wiki/Useful-tips)
