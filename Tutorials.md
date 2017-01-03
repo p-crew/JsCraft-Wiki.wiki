@@ -12,6 +12,7 @@ Here are all of the current tutorials for JsCraft, starting off basic and workin
 * [The plugin system](https://github.com/pcr3w/JsCraft-Wiki/wiki/The-plugin-system) - Adding custom plugins for inter-mod communication
 * [Localisation](https://github.com/pcr3w/JsCraft-Wiki/wiki/Localisation) - Adding translations for items, blocks, etc in different languages
 * [Custom blocks](https://github.com/pcr3w/JsCraft-Wiki/wiki/Custom-Blocks) - Creating a new block with custom actions
+* [Custom block models](https://github.com/pcr3w/JsCraft-Wiki/wiki/Custom-block-models) - Adding non-standard block models to modded blocks
 * _More planned..._
 
 ## Intermediate
