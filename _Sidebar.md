@@ -17,6 +17,7 @@
     * [The plugin system](https://github.com/pcr3w/JsCraft-Wiki/wiki/The-plugin-system)
     * [Localisation](https://github.com/pcr3w/JsCraft-Wiki/wiki/Localisation)
     * [Custom blocks](https://github.com/pcr3w/JsCraft-Wiki/wiki/Custom-Blocks)
+    * [Custom block models](https://github.com/pcr3w/JsCraft-Wiki/wiki/Custom-block-models)
  * Intermediate
     * [Custom armour and tools](https://github.com/pcr3w/JsCraft-Wiki/wiki/Creating-armour-and-tools)
  * Advanced
